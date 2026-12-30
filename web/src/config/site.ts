@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠大治町";
 export const HERO_IMAGE_PATH = "/images/hero-oharu.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川とあま城、桜を望む大治町らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-23";
-export const NEXT_UPDATE = "2026-12-30";
+  "川と田園、住宅地を望む風景のイラスト";
+export const LAST_UPDATED = "2026-12-30";
+export const NEXT_UPDATE = "2027-01-06";
